@@ -39,6 +39,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Canva](https://www.canva.com/youtube/) — Graphics and thumbnails creation for YouTube.
 - [StreamYard](https://streamyard.com/) — Browser-based live streaming tool.
 - [Clips Kitty](https://github.com/ColinGPT9/clips-studio) — Open-source desktop app that turns long videos and streams into captioned YouTube Shorts on your own PC.
+- [YouTube Transcript Export](https://microsoftedge.microsoft.com/addons/detail/glplffbabkidmgboinalcdjelenheall) — Edge extension that exports a video's transcript to TXT, Markdown, SRT, or VTT, fully local with no account or uploads.
 
 ## YouTube SEO & Analytics
 
